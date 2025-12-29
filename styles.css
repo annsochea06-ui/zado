@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,800;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+    display: flex;
+    justify-content: center;
+}
+.container {
+    width: 70%;
+    height: 70vh;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/055/413/941/non_2x/nature-background-with-beautiful-sunset-view-over-the-sea-and-silhouette-of-trees-vector.jpg");
+    background-position: center;
+    background-size: cover;
+    opacity: 0.9;
+}
+.content {
+    display: flex;
+    justify-content: space-around;
+}
+.title h1 {
+    color: orangered
+
+
+}
+.link {
+    padding: 20px;
+}
+.link a {
+    color: rgb(254, 253, 253);
+    text-decoration: none;
+    font-size: 20px;
+}
+.btn {
+    padding: 20px;
+    width: 25%;
+}
+.btn button {
+    height: 40px;
+    width: 50%;
+    background: none;
+    color: white;
+    border: 1px solid white;
+    border-radius: 2px;
+}
+.btn .long {
+    width: 40%;
+    margin-right: 20px;
+    background-color: orangered;
+    color: white;
+    border: 1px solid white;
+    border-radius: 3px;
+    
+}
+.v11 {
+    display: flex;
+    justify-content: space-around;
+}
+.v12 {
+    padding: 10vh;
+}
+h3 {
+    color: aliceblue;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 50px;
+}
+p {
+    color: aliceblue;
+}
+.v13 {
+    width: 30%;
+    height: 55vh;
+    background: none;
+    border-radius: 5px;
+    border: 1px solid white;
+    
+}
+.form {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+.form button {
+    width: 80%;
+    height: 5vh;
+    border-radius: 5px;
+    font-weight: bold;
+    color: orangered;
+    border: 1px solid orangered;
+    margin-left: 25px;
+} 
+input {
+    background: none;
+    border: 1px solid white;
+    border-radius: 4px;
+    height: 3vh;
+    width: 250px;
+}
+label {
+    color: aliceblue;
+}
+.vivo {
+    padding: 4vh;
+    width: 80%;
+
+}
+.icon {
+    width: 80%;
+    height: 5vh;
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 20px
+    
+}
+.icon i {
+    font-size: 30px;
+    color: white;
+    margin-top: 10px;
+}
